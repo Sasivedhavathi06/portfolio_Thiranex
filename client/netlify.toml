@@ -1,0 +1,17 @@
+# Netlify Configuration for React App
+# Save this as netlify.toml in the root of the client folder
+
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.environment]
+  REACT_APP_API_URL = "https://your-api.herokuapp.com"
+
+[context.development.environment]
+  REACT_APP_API_URL = "http://localhost:5000"

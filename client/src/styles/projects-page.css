@@ -1,0 +1,38 @@
+.projects-page {
+  background-color: #f8f9fa;
+}
+
+body.dark-mode .projects-page {
+  background-color: #1f1f1f;
+}
+
+.page-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px 0;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.page-header p {
+  font-size: 18px;
+  color: #666;
+}
+
+body.dark-mode .page-header p {
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 30px 20px 0;
+  }
+
+  .page-header h1 {
+    font-size: 32px;
+  }
+}
